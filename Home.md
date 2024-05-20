@@ -20,6 +20,32 @@ If you're new to Pson, this section will help you get up and running quickly. Le
 
 Follow these step-by-step instructions to install Pson in your Java environment. We'll cover the prerequisites and guide you through the installation process.
 
+### Eclipse
+
+> 1: download the latest release from the [Release](https://github.com/klimdanick/Pson-Jarser/releases) page
+
+> 2: right-click on the project
+
+> 3: go to Build Path -> Add external archive
+
+> 4: select the jay you downloaded
+
+> 5: Pson is now in your project
+
+### IntelliJ
+
+> 1: download the latest release from the [Release](https://github.com/klimdanick/Pson-Jarser/releases) page
+
+> 2: rightclick on your project > Open Module Settings
+
+> 3: Navigate to Modules -> Dependencies
+
+> 4: Click on the + symbol and then on JARs or Directories
+
+> 5: select the jar you downloaded
+
+> 6: Pson is now in your project
+
 ## Usage
 
 Learn how to integrate Pson into your Java projects and harness its full potential. We'll provide examples, code snippets, and best practices to help you use the library effectively.

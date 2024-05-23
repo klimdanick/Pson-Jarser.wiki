@@ -3,6 +3,20 @@
 
 Welcome to the API Documentation for Pson. This section provides detailed information about the classes, methods, and parameters available in the library. Each entry includes descriptions, usage examples, and links to the relevant source code.
 
+## Table of Contents
+
+1. [Parser](#Parser)
+2. [Pson](#Class_Pson)
+    - [fromString](#class1)
+    - [fromFile](#class2)
+    - [toFile](#class3)
+    - ...
+3. [Method Documentation](#method-documentation)
+    - [Class1 Methods](#class1-methods)
+    - [Class2 Methods](#class2-methods)
+    - ...
+4. [Parameter Documentation](#parameter-documentation)
+5. [Code Examples](#code-examples)
 ***
 ## Parser  ``(nl.klimdanick.nl.Parser)``
 
@@ -98,3 +112,43 @@ public class Example{
 	}
 }
 ```
+***
+ #### Object get(String key)  | [getInt(), getString(), getBoolean(), getDouble(), getArray(), getObject()]
+ returns the value assigned to the given key
+##### Parameters:
+* String key: the key to get the assigned value of
+##### Returns:
+* Object: the value assigned to the given key
+\* can also be another type if a type specific method is used (e.g. getInt())
+##### Example:
+```java
+import nl.klimdanick.DataStructure.JsonObject;
+
+public class Example{
+	public static void main(String[] args) {
+		JsonObject obj = new JsonObject().set("name", "klimdanick").set("age", 20);
+
+		System.out.println(obj.get("name"));   // return Object (not recommended)
+		System.out.println(obj.getInt("age")); // returns integer (recommended)
+	}
+}
+```
+***
+ #### String toString()
+converts the jsonObject to a json String.
+##### Returns:
+* String: the json string
+##### Example:
+```java
+import nl.klimdanick.DataStructure.JsonObject;
+
+public class Example{
+	public static void main(String[] args) {
+		JsonObject obj = new JsonObject().set("name", "klimdanick").set("age", 20);
+		
+		String jsonString = obj.toString();
+		System.out.println(obj);   // toString() automaticly called in println
+	}
+}
+```
+*** 

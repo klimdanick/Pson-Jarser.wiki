@@ -47,7 +47,7 @@ Follow these step-by-step instructions to install Pson in your Java environment.
 
 ## API Documentation
 
-Explore the detailed API documentation for Pson. Browse through the classes, methods, and parameters to understand how to use each component of the library.
+Explore the detailed [API documentation](https://github.com/klimdanick/Pson-Jarser/wiki/Api-documentation) for Pson. Browse through the classes, methods, and parameters to understand how to use each component of the library.
 
 ## Examples
 

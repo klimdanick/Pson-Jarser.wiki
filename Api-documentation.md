@@ -2,20 +2,6 @@
 
 Welcome to the API Documentation for Pson. This section provides detailed information about the classes, methods, and parameters available in the library. Each entry includes descriptions, usage examples, and links to the relevant source code.
 
-## Table of Contents
-
-1. [Parser](#Parser)
-2. [Pson](#Class_Pson)
-    - [fromString](#class1)
-    - [fromFile](#class2)
-    - [toFile](#class3)
-    - ...
-3. [Method Documentation](#method-documentation)
-    - [Class1 Methods](#class1-methods)
-    - [Class2 Methods](#class2-methods)
-    - ...
-4. [Parameter Documentation](#parameter-documentation)
-5. [Code Examples](#code-examples)
 ***
 ## Parser  ``(nl.klimdanick.nl.Parser)``
 

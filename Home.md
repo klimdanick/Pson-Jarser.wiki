@@ -6,11 +6,10 @@ Welcome to the official wiki for Pson! This wiki serves as a comprehensive guide
 
 1. [Getting Started](#getting-started)
 2. [Installation](#installation)
-3. [Usage](#usage)
-4. [API docs](#api-documentation)
-5. [Examples](#examples)
-6. [FAQs](#faqs)
-7. [Contact Us](#contact-us)
+3. [API docs](#api-documentation)
+4. [Examples](#examples)
+5. [FAQs](#faqs)
+6. [Contact Us](#contact-us)
 
 ## Getting Started
 

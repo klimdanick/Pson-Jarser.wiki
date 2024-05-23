@@ -1,5 +1,4 @@
 
-# API Documentation
 
 Welcome to the API Documentation for Pson. This section provides detailed information about the classes, methods, and parameters available in the library. Each entry includes descriptions, usage examples, and links to the relevant source code.
 
@@ -152,3 +151,109 @@ public class Example{
 }
 ```
 *** 
+### class JsonArray extends ArrayList
+a dynamic array that can be used as an jsonArray
+#### methods:
+ ***
+ #### JsonArray addItem(Object o)
+add an item to the jsonArray
+##### Parameters:
+* Object o: the item to add to the array
+##### Returns:
+* JsonArray: the array itself (can be used to chain these methods)
+##### Example:
+```java
+import nl.klimdanick.Parser.Pson;
+import nl.klimdanick.DataStructure.JsonArray;
+
+public class Example{
+	public static void main(String[] args) {
+		//                                 Value (String)  | Value (int)
+		JsonArray data = new JsonObject().add("klimdanick").add(20);
+		//												   ^  chaining add methods 
+		System.out.println(data);
+	}
+}
+```
+***
+ #### String toString()
+converts the jsonArray to a json String.
+##### Returns:
+* String: the json string
+##### Example:
+```java
+import nl.klimdanick.DataStructure.JsonArray;
+
+public class Example{
+	public static void main(String[] args) {
+		JsonArray data = new JsonObject().add("klimdanick").add(20);
+		
+		String jsonString = data.toString();
+		System.out.println(data);   // toString() automaticly called in println
+	}
+}
+```
+***
+ #### public int getInt(int i) | [getInt(), getString(), getBoolean(), getDouble(), getArray(), getObject()]
+ returns the value at the position of the index
+##### Parameters:
+* int i: the index to retrieve the value from
+##### Returns:
+* int: the value at positon i
+\* can also be another type if a type specific method is used (e.g. getString())
+##### Example:
+```java
+import nl.klimdanick.DataStructure.JsonArray;
+
+public class Example{
+	public static void main(String[] args) {
+		JsonArray data = new JsonObject().add("klimdanick").add(20);
+
+		System.out.println(data.getString(0));
+		System.out.println(data.getInt(1));
+	}
+}
+```
+*** 
+### class KeyValuePair \<T>
+a json key-value pair.
+***
+#### Fields
+* String key
+* T value
+***
+#### methods:
+#### KeyValuePair(String key, T value)
+the constructor of a key-value pair.
+##### Parameters:
+* String key: the key of the pair
+* T value: the value of the pair
+##### Example:
+```java
+import nl.klimdanick.DataStructure.JsonObject;
+import nl.klimdanick.DataStructure.KeyValuePair;
+
+public class Example{
+	public static void main(String[] args) {
+		JsonArray data = new JsonObject();
+		data.fields.add(new KeyValuePair("name", "klimdanick"));
+	}
+}
+```
+***
+#### String toString()
+converts the key-value pair to a json string
+##### returns:
+* String: the json string
+##### Example:
+```java
+import nl.klimdanick.DataStructure.KeyValuePair;
+
+public class Example{
+	public static void main(String[] args) {
+		String jsonString = new KeyValuePair("name", "klimdanick").toString();
+		// ^ returns: "name": "klimdanick"
+	}
+}
+```
+***
